@@ -1,1 +1,2 @@
-# cyber
+WEATHER APPLICATION(MAY 2024):
+  As part of my postgraduate coursework, I developed a Weather Detection and Forecast Application using Python. The app provides real-time weather updates and forecasts for multiple cities by integrating APIs such as OpenWeatherMap and OpenMeteo. It features a user-friendly GUI built with Tkinter, visualizations using Matplotlib, and handles API communication via the Requests library. This project strengthened my skills in API integration, GUI development, and data visualization. 
