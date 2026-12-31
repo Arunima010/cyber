@@ -1,1 +1,1 @@
-print("Hello from ASTRA-Q"))
+print("Hello from ASTRA-Q")
